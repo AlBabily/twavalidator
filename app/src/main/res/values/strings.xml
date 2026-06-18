@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">twa-validator</string>
+    <string name="twa_url">https://twa-validator.vercel.app</string>
+    <string name="asset_statements">
+        [{\n  \"relation\": [\n    \"delegate_permission/common.handle_all_urls\",\n    \"delegate_permission/common.use_as_origin\"\n  ],\n  \"target\": {\n    \"namespace\": \"android_app\",\n    \"package_name\": \"com.al.twa_validator\",\n    \"sha256_cert_fingerprints\": [\n      \"80:53:E3:5D:3C:FD:0F:FC:FC:B0:9D:C2:BA:7E:40:B2:B2:6E:35:7F:C6:FE:C2:8B:09:28:0E:1B:D2:61:E4:D1\"\n    ]\n  }\n}]
+    </string>
+    <string name="open_hamburger_menu">Open Hamburger Menu</string>
+    <string name="close_hamburger_menu">Close Hamburger Menu</string>
+    <string name="profile_dashboard">Profile Dashboard</string>
+    <string name="main_system_menu">Main System Menu</string>
+</resources>

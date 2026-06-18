@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- Ensure your theme looks like this base parent configuration -->
+    <style name="Theme.Twavalidator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color elements -->
+        <item name="colorPrimary">#007bff</item>
+        <item name="colorSecondary">#0056b3</item>
+    </style>
+
+    <style name="Base.Theme.Twavalidator" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+</resources>
